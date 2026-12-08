@@ -39,3 +39,17 @@ See `docs/ARCHITECTURE.md` for the full code map and invariants.
 - Single quotes for strings. `frozen_string_literal: true` in every file.
 - Max line length: 120 (specs exempt).
 - Target Ruby: 2.7+.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in this repo's GitHub Issues, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
